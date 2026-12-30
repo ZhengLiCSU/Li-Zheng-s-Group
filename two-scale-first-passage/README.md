@@ -26,4 +26,23 @@ The last command joins the numbered files in order, checks the SHA-256 digest of
 - `main/Frame_checks`: time integration, reporting interval, changes in median wind speed, allocation sensitivity and recorded online costs.
 - `main/Table7_MFMC`: stratified comparison from sufficient statistics.
 
-An independent group is the resampling unit. Targets, methods and repeated allocations within a group share inputs. The main archive reproduces the published statistical analysis. Original response-history archives, pretrained operators and full upstream solver inputs are available on reasonable request from the corresponding author. See the individual README files for run conditions and data provenance.
+An independent group is the resampling unit. Targets, methods and repeated allocations within a group share inputs.
+
+## Recompute from the physical models
+
+For fresh online calculations, optionally extract the three solvers and their fitted parameters into the same workspace. The commands below start from the repository subdirectory containing this README and use a new output folder.
+
+```sh
+python reproduce.py --models --keep workspace --extract-only
+cd workspace/main/Two_scale
+python -m pip install -r requirements.txt
+python solve.py analytical --group 0 --n 2048 --hf 32
+python solve.py duffing --group 0 --n 2048 --hf 32
+python prepare_proposal.py
+python prepare_frame.py
+python solve.py frame --group 0 --n 2048 --hf 32
+```
+
+Use a 64-bit Python 3.13 environment and the CPU version of PyTorch. For reproducible timing and linear algebra use a single thread for BLAS, OpenMP and Numba. Both preparation scripts are needed only once for the frame. They reconstruct the large proposal tables and response operators from compact inputs. The lower-dimensional linear projection is used only for proposal construction. The online HF calculation uses the nonlinear frame.
+
+Each call solves both methods on the same group and compares its estimates with the archived group after evaluation. The reported difference is an absolute probability difference. Use `--grid` in place of `--n 2048 --hf 32` to evaluate all six allocations for one group. For the independent replication of the frame, add `--repeat`. The scripts reuse the fitted models. The compact release omits the full training and raw time-history archives, which can be requested from the corresponding author. See the individual README files for run conditions and data provenance.
