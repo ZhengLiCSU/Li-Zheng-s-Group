@@ -11,6 +11,7 @@ import sys
 ROOT = Path(__file__).resolve().parent
 MANIFEST = {
     "main": ("grouped", 21, "f78968c1b133f62195ea392712905dd4ff1210e416164de23ea6124536d33624", "reproduce.py"),
+    "crossed": ("crossed", 8, "274532e905c84570c7a53d235013e40c402cdd15a5bd6612e259ea1f06754f10", "reproduce.py"),
 }
 SOLVER_KEY = ("model_assets", 22, "04fccd83c65398624cc51e285ba4157064f6ab93b0775189b08577a91b825676", "solve.py")
 
