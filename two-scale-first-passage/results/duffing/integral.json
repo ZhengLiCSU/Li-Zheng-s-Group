@@ -1,0 +1,12 @@
+{
+  "groups": 4096,
+  "reference_groups": 256,
+  "paired_bootstrap_repetitions": 50000,
+  "without_increment_rrmse_pct": 1.6646154112176397,
+  "with_increment_rrmse_pct": 1.0993363691861775,
+  "relative_reduction_pct": 33.95853710245116,
+  "paired_95_pct": [
+    33.08631712789037,
+    34.48068099623963
+  ]
+}

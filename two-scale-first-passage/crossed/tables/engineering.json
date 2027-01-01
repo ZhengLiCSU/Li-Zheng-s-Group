@@ -1,0 +1,11 @@
+{
+  "checks": 1152,
+  "negative_cdf": 0,
+  "nonmonotone": 0,
+  "ties_direct": 5,
+  "negative_modes": 0,
+  "mode_records": 2304,
+  "min_cdf": 1.847904397527399e-07,
+  "min_mode": 4.611686892318639e-06,
+  "max_abs_percentage_point_difference": 0.2220334587808681
+}

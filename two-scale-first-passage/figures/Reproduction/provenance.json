@@ -1,0 +1,18 @@
+{
+  "hashes": {
+    "Amplitude.npz": "a80ef8d8c3431a33bcbf586133cee2737fb91ac759366ecc2d9e3cee5bba1850",
+    "Analytical.mat": "c4ca38c8cb42633abd083e37ffb04fb21127c59814a65a9b436f1e82021c9a70",
+    "Case11.npz": "a001223efaa9ae35bd1fe1b75b4895dce1570e50adac0649f2e39f7d8eba1653",
+    "Case18.npz": "8a02e3f896c33dac1c8a4c6e0857a2847bd93dc704a258c8a7ad6a7c826bea43",
+    "Case6.npz": "693fa8a6323e92d87cc5b0bd559e8dc8facd68e60b543e1186cfb31ddf44dda6",
+    "F08.mat": "3cee5042dae005604ab9bcf1d11f72fb451b8a1c35ba3c36a6d408bbdf19e0d7",
+    "F14.mat": "907865db7aea2dbbb4155e01a4d8e7db5566f2a2514399a3b838ac51a4725871",
+    "F16.mat": "46a1e6177f7a14a0a25c7c871c020e6c8d61dbbd4b8ea600f76294723901887e",
+    "F17.mat": "fc416abc2fe5329a10e2c8e064d2b1e3faf4c049fd3bd61e96ca49c269167bd1",
+    "PeakError.npz": "0c4387e74ab703625549c51f358fa87b3a487faf8ea6d77b2f54d9010cdf77f4",
+    "PeakGrid.npz": "a0e37127c65a949682875d9cb256590fcc41a4dcd21fb8361c57658bfeffd583",
+    "WindError.npz": "c71e6a9b39a91d8be1a7f8ce7b874f2669391f9c814b17fd1d715c1884fb4b8f",
+    "WindReference.npz": "17d3a2e45ed40df128f18e23aa14adda968b26a1a8e58db31f9278d7d965d443",
+    "WindStages.npz": "366186f4cb84c7a678c71fe7da4b38b3952403ddae07bb38a46018122c08dd59"
+  }
+}

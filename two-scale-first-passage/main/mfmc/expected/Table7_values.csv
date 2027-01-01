@@ -1,0 +1,8 @@
+﻿Analysis,"Primary, 32 HF","Primary, 64 HF","New, 32 HF","New, 64 HF"
+Direct HF IS,11.0875,7.8400,11.1432,7.8791
+Nested MFMC,7.0056,4.9879,6.2014,4.4292
+Stratified MFMC,2.1880,1.5895,2.0585,1.5193
+Common controls only,0.1966,0.1948,0.2080,0.2068
+384 environmental terms,0.1717,0.1697,0.1853,0.1839
+384 harmonic terms,0.1385,0.1355,0.1533,0.1506
+192 terms of each type,0.1028,0.0988,0.1171,0.1135

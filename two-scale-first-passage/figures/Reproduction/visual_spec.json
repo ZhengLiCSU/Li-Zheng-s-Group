@@ -1,0 +1,135 @@
+{
+  "version": "3.0",
+  "source": "Response histories and paired probability calculations for the analytical model, Duffing oscillator and wind-excited frame.",
+  "width": 1000,
+  "font": "Euclid",
+  "data_colors": [
+    "#000000",
+    "#FF0000",
+    "#0000FF"
+  ],
+  "line_width_pt": 1.6,
+  "symbol_size_pt": 6.5,
+  "axis_title": 15.5,
+  "tick": 14,
+  "panel_title": 16.5,
+  "key": 13.3,
+  "marker_kinds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "neutral_fills": [
+    "#EAEAEA",
+    "#F3F3F3"
+  ],
+  "palettes": {
+    "magnitude": "Rainbow.pal",
+    "error": "Thermometer.pal",
+    "density": "Rainbow.pal"
+  },
+  "note": "Widths refer to the Origin page. Continuous traces have contrasting strokes without symbols. Points identify separate samples, measured nodes or design configurations. Antialiasing is checked on export and project reload.",
+  "sources": {
+    "4": [
+      "Analytical.mat",
+      4296,
+      1368
+    ],
+    "5": [
+      "PeakGrid.npz",
+      4296,
+      1368
+    ],
+    "6": [
+      "Case6.npz",
+      4296,
+      2598
+    ],
+    "7": [
+      "PeakError.npz",
+      4296,
+      1398
+    ],
+    "8": [
+      8,
+      4296,
+      4050
+    ],
+    "9": [
+      8,
+      4296,
+      3018
+    ],
+    "10": [
+      8,
+      4296,
+      1434
+    ],
+    "11": [
+      "Case11.npz",
+      4296,
+      2598
+    ],
+    "12": [
+      "Amplitude.npz",
+      4296,
+      1398
+    ],
+    "14": [
+      14,
+      4344,
+      2898
+    ],
+    "15": [
+      "WindError.npz",
+      4296,
+      1398
+    ],
+    "16": [
+      16,
+      4296,
+      2850
+    ],
+    "17": [
+      17,
+      4296,
+      2850
+    ],
+    "18": [
+      "Case18.npz",
+      4296,
+      2598
+    ],
+    "19": [
+      "WindReference.npz",
+      4296,
+      2598
+    ],
+    "20": [
+      "WindStages.npz",
+      4296,
+      1398
+    ]
+  },
+  "fields": {
+    "4": "Response surface, peak error and signed histories",
+    "5": "Recorded peak relative to the continuous maximum at the middle limit",
+    "6": "Analytical errors and simultaneous intervals for paired gains",
+    "7": "Analytical error contributions, repetitions and dependence on threshold",
+    "8": "Responses and peak predictions, two limit-window insets and empirical CDFs.",
+    "9": "Phase paths, occupied bins, empirical quantiles and mean error reduction by LF interval and position within the interval.",
+    "10": "Correspondence between LF output nodes, LF substeps and HF reporting times.",
+    "11": "Duffing errors and simultaneous intervals for paired gains",
+    "12": "Profile evaluations, error components and controlled comparison of integrals",
+    "14": "Signed drift field, first crossings with whole-period strips, displacement profiles.",
+    "15": "Frame error contributions averaged over target wind speeds",
+    "16": "Paired maxima, paired first crossing times, histograms and interval CDFs from the direct sample.",
+    "17": "Time evolution, ranked contribution, probability by limit and running relative estimates.",
+    "18": "Frame errors and simultaneous intervals for paired gains",
+    "19": "Frame replication with independent and shared-input references",
+    "20": "Refined predictions and allocation on the replication groups"
+  },
+  "subtitles": "Entire title including its letter centered above the axes rectangle. Inset axes do not get additional headings."
+}

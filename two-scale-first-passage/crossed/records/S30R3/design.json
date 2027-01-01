@@ -1,0 +1,22 @@
+{
+  "structure": 30,
+  "rank": 3,
+  "digest": "a39aff9c07d05976c68971988f3fd5cf4769f43373aca659f5f079528ceca912",
+  "screen": 4096,
+  "candidate": 2048,
+  "budgets": [
+    32,
+    64
+  ],
+  "pilots": 6,
+  "n_development": 20,
+  "n_evaluation": 192,
+  "n_reference": 64,
+  "n_direct_per_group": 1024,
+  "streams": {
+    "dev": 38110363,
+    "ref": 51578137,
+    "test": 99358051,
+    "checks": 400902105
+  }
+}

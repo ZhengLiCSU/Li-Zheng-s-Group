@@ -1,0 +1,26 @@
+{
+  "groups": {
+    "sha256": "21d22aa2318008efbbd6bbbb7fde448952b703ec26f83fb6dddd6fa255041bce",
+    "files": 81
+  },
+  "parameters": {
+    "sha256": "ef8425407334c98e44389b07089b83c3358c04db8829f7fecfb61fbfa1c0dd16",
+    "files": 33
+  },
+  "crossed": {
+    "sha256": "7635531c1fd1ca70972ee2fed8a487e79380d2cc8f6eca13ade8d17ce20aa6dc",
+    "files": 40
+  },
+  "paired": {
+    "sha256": "4bf266dffeebb5922798366b2ca064a21a128b23d9abc784669e22491e283e98",
+    "files": 3
+  },
+  "plots": {
+    "sha256": "28f0565c6c9e47a3c7f6e1230a9f22a724a73a8a150d747c1497b2231e4e8c21",
+    "files": 16
+  },
+  "validation": {
+    "sha256": "a783b9d6f28cc2e0d6a288828165e1a46452ef9b2fa24dd0da2762de72c1fb83",
+    "files": 128
+  }
+}
