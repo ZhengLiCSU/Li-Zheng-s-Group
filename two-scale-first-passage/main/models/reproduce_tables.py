@@ -313,7 +313,7 @@ def main():
     parser.add_argument(
         "--intervals", action="store_true", help="50000 paired bootstrap replicates per model"
     )
-    parser.add_argument("--output", type=Path, default=Path("tables"))
+    parser.add_argument("--output", type=Path, default=ROOT / "tables")
     args = parser.parse_args()
     out = args.output.resolve()
     if out in [ROOT / "records", ROOT / "expected"]:
